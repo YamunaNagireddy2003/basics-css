@@ -6,14 +6,16 @@
     <link ref="style sheets" href="./external.css">
     <style>
          p{
-            color: aqua !important ;
+            color: aqua !important;
         }
     </style>
     <title>Document</title>
 </head>
 <body>
-    <h1 style="color:blueviolet">3 ways of css</h1>
-    <ul >
+    <h1>introduction of css</h1>
+    <p>CSS is a styling language used to describe the presentation of a web page written in HTML. While HTML structures the content (like text, images, buttons), CSS controls how that content looks—its colors, fonts, layouts, spacing, animations, and responsiveness.</p>
+    <h2>styling methods</h2>
+    <ol >
         <li>inline</li>
            <dh>Styles are written directly inside the HTML element using the style attribute.</dh>
         <li>internal</li>
